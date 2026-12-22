@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hello, I'm Steve Solo 👋
 
-<!--
-**SoloState/SoloState** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Known online as Steve Solo and Stephen Godden IRL. 
 
-Here are some ideas to get you started:
+I'm developing practical skills in cybersecurity, Python programming, Linux and networking, documenting my learning journey and projects along the way.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔐 What I'm Learning
+
+- Cybersecurity fundamentals
+- Python programming
+- Linux administration
+- Networking and network security
+- Penetration testing and vulnerability assessment
+
+## 🧪 My Practical Environment
+
+I enjoy learning through hands-on experimentation and building my own lab environments.
+
+- Ubuntu Linux
+- VirtualBox
+- Metasploitable
+- Network analysis and security testing
+
+## 🎯 My Goal
+
+To develop strong practical cybersecurity skills, build useful tools, understand how systems work and contribute to the cybersecurity community.
+
+## 📚 My Journey
+
+This profile will grow as I learn, experiment and develop new projects.
+
+*Always learning. Always investigating. Stay curious, stay alive.&#x20;*
